@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="100%" height="100%" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+    <linearGradient id="boxGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#334155" />
+    </linearGradient>
+    <linearGradient id="boxGradIndigo" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4338ca" />
+      <stop offset="100%" stop-color="#3730a3" />
+    </linearGradient>
+    <linearGradient id="boxGradEmerald" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#047857" />
+      <stop offset="100%" stop-color="#065f46" />
+    </linearGradient>
+    <linearGradient id="boxGradCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0e7490" />
+      <stop offset="100%" stop-color="#155e75" />
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000000" flood-opacity="0.4" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1000" height="420" rx="16" fill="url(#bgGrad)" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Title & Subtitle -->
+  <text x="500" y="38" text-anchor="middle" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="20" font-weight="800" letter-spacing="0.5">
+    Educational ASR Benchmarking Architecture &amp; Gateway
+  </text>
+  <text x="500" y="60" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12">
+    Zero-Parquet Lazy Audio Streaming · Universal Model Provider Gateway · Multi-Task Evaluation
+  </text>
+
+  <!-- Step 1: Datasets -->
+  <g filter="url(#shadow)">
+    <rect x="35" y="90" width="180" height="280" rx="12" fill="url(#boxGrad1)" stroke="#475569" stroke-width="1.2"/>
+    <rect x="47" y="102" width="156" height="28" rx="6" fill="#3b82f6" fill-opacity="0.2"/>
+    <text x="125" y="121" text-anchor="middle" fill="#60a5fa" font-family="system-ui, sans-serif" font-size="12" font-weight="700">1. CORPORA &amp; AUDIO</text>
+    
+    <!-- Dataset Chips -->
+    <rect x="47" y="145" width="156" height="42" rx="6" fill="#0f172a" stroke="#334155"/>
+    <text x="57" y="162" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="11" font-weight="600">CMU Kids Corpus</text>
+    <text x="57" y="177" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="10">5,180 Read utts · K–3</text>
+
+    <rect x="47" y="195" width="156" height="42" rx="6" fill="#0f172a" stroke="#334155"/>
+    <text x="57" y="212" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="11" font-weight="600">CSLU Kids Scripted</text>
+    <text x="57" y="227" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="10">71,380 Single Words · K–10</text>
+
+    <rect x="47" y="245" width="156" height="42" rx="6" fill="#0f172a" stroke="#334155"/>
+    <text x="57" y="262" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="11" font-weight="600">CSLU Spontaneous</text>
+    <text x="57" y="277" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="10">1,101 Unscripted Stories</text>
+
+    <rect x="47" y="295" width="156" height="42" rx="6" fill="#0f172a" stroke="#334155"/>
+    <text x="57" y="312" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="11" font-weight="600">MyST &amp; NTO Math</text>
+    <text x="57" y="327" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="10">12,715 Conversational Turns</text>
+    
+    <text x="125" y="358" text-anchor="middle" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="10" font-weight="600">⚡ Lazy Audio Byte Stream</text>
+  </g>
+
+  <!-- Arrow 1 -> 2 -->
+  <path d="M 215 230 L 265 230" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="4 4" />
+  <polygon points="265,225 275,230 265,235" fill="#38bdf8"/>
+
+  <!-- Step 2: Prompt Ladder & Orchestration -->
+  <g filter="url(#shadow)">
+    <rect x="275" y="90" width="195" height="280" rx="12" fill="url(#boxGradIndigo)" stroke="#6366f1" stroke-width="1.2"/>
+    <rect x="287" y="102" width="171" height="28" rx="6" fill="#4f46e5" fill-opacity="0.4"/>
+    <text x="372" y="121" text-anchor="middle" fill="#c7d2fe" font-family="system-ui, sans-serif" font-size="12" font-weight="700">2. RUNNER &amp; PROMPTS</text>
+
+    <!-- Content inside step 2 -->
+    <rect x="287" y="145" width="171" height="58" rx="6" fill="#1e1b4b" stroke="#4338ca"/>
+    <text x="297" y="165" fill="#a5b4fc" font-family="system-ui, sans-serif" font-size="11" font-weight="700">Prompt Ladder Strategy</text>
+    <text x="297" y="180" fill="#e0e7ff" font-family="system-ui, sans-serif" font-size="10">P0: Minimalist (Zero Halluc.)</text>
+    <text x="297" y="194" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="10">P3/P4: Detailed / Format-locked</text>
+
+    <rect x="287" y="215" width="171" height="65" rx="6" fill="#1e1b4b" stroke="#4338ca"/>
+    <text x="297" y="234" fill="#a5b4fc" font-family="system-ui, sans-serif" font-size="11" font-weight="700">Execution Engine</text>
+    <text x="297" y="249" fill="#e0e7ff" font-family="system-ui, sans-serif" font-size="10">• Resumable .partial streaming</text>
+    <text x="297" y="263" fill="#e0e7ff" font-family="system-ui, sans-serif" font-size="10">• Jittered backoff (HTTP 429)</text>
+    <text x="297" y="275" fill="#e0e7ff" font-family="system-ui, sans-serif" font-size="10">• Multi-threaded worker pool</text>
+
+    <rect x="287" y="292" width="171" height="60" rx="6" fill="#1e1b4b" stroke="#4338ca"/>
+    <text x="297" y="311" fill="#a5b4fc" font-family="system-ui, sans-serif" font-size="11" font-weight="700">Standard Text Cleaners</text>
+    <text x="297" y="326" fill="#e0e7ff" font-family="system-ui, sans-serif" font-size="10">• OpenAI Whisper spelling map</text>
+    <text x="297" y="340" fill="#e0e7ff" font-family="system-ui, sans-serif" font-size="10">• Contraction normalizer</text>
+  </g>
+
+  <!-- Arrow 2 -> 3 -->
+  <path d="M 470 230 L 515 230" stroke="#818cf8" stroke-width="2.5" stroke-dasharray="4 4" />
+  <polygon points="515,225 525,230 515,235" fill="#818cf8"/>
+
+  <!-- Step 3: Model Inference Track -->
+  <g filter="url(#shadow)">
+    <rect x="525" y="90" width="200" height="280" rx="12" fill="url(#boxGradCyan)" stroke="#06b6d4" stroke-width="1.2"/>
+    <rect x="537" y="102" width="176" height="28" rx="6" fill="#0891b2" fill-opacity="0.3"/>
+    <text x="625" y="121" text-anchor="middle" fill="#a5f3fc" font-family="system-ui, sans-serif" font-size="12" font-weight="700">3. MODEL SUITE</text>
+
+    <rect x="537" y="145" width="176" height="48" rx="6" fill="#164e63" stroke="#0e7490"/>
+    <text x="547" y="165" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="11" font-weight="700">Proprietary Foundation</text>
+    <text x="547" y="180" fill="#f0fdfa" font-family="system-ui, sans-serif" font-size="10">gemini-3.8-flash (Rank #1) · GPT-4o</text>
+
+    <rect x="537" y="205" width="176" height="48" rx="6" fill="#164e63" stroke="#0e7490"/>
+    <text x="547" y="225" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="11" font-weight="700">Open-Source Speech LLMs</text>
+    <text x="547" y="240" fill="#f0fdfa" font-family="system-ui, sans-serif" font-size="10">Qwen3-ASR 1.7B (HF Native FP16)</text>
+
+    <rect x="537" y="265" width="176" height="48" rx="6" fill="#164e63" stroke="#0e7490"/>
+    <text x="547" y="285" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="11" font-weight="700">Standard Baselines</text>
+    <text x="547" y="300" fill="#f0fdfa" font-family="system-ui, sans-serif" font-size="10">Whisper Large v3 · wav2vec 2.0</text>
+
+    <rect x="537" y="323" width="176" height="38" rx="6" fill="#164e63" stroke="#0e7490"/>
+    <text x="547" y="340" fill="#facc15" font-family="system-ui, sans-serif" font-size="10" font-weight="700">★ NTO Fine-Tuned Weights</text>
+    <text x="547" y="353" fill="#fef08a" font-family="system-ui, sans-serif" font-size="9">Child Acoustic Adapted Models</text>
+  </g>
+
+  <!-- Arrow 3 -> 4 -->
+  <path d="M 725 230 L 770 230" stroke="#34d399" stroke-width="2.5" stroke-dasharray="4 4" />
+  <polygon points="770,225 780,230 770,235" fill="#34d399"/>
+
+  <!-- Step 4: Multi-Task Evaluation & Public Goods -->
+  <g filter="url(#shadow)">
+    <rect x="780" y="90" width="185" height="280" rx="12" fill="url(#boxGradEmerald)" stroke="#10b981" stroke-width="1.2"/>
+    <rect x="792" y="102" width="161" height="28" rx="6" fill="#059669" fill-opacity="0.4"/>
+    <text x="872" y="121" text-anchor="middle" fill="#a7f3d0" font-family="system-ui, sans-serif" font-size="12" font-weight="700">4. EVALUATION &amp; HUB</text>
+
+    <rect x="792" y="145" width="161" height="48" rx="6" fill="#064e3b" stroke="#047857"/>
+    <text x="802" y="165" fill="#6ee7b7" font-family="system-ui, sans-serif" font-size="11" font-weight="700">ASR Error Metrics</text>
+    <text x="802" y="180" fill="#ecfdf5" font-family="system-ui, sans-serif" font-size="10">Micro/Macro WER · CER · S/I/D</text>
+
+    <rect x="792" y="205" width="161" height="50" rx="6" fill="#064e3b" stroke="#047857"/>
+    <text x="802" y="224" fill="#6ee7b7" font-family="system-ui, sans-serif" font-size="11" font-weight="700">Subgroup Disparity</text>
+    <text x="802" y="238" fill="#ecfdf5" font-family="system-ui, sans-serif" font-size="10">Age Bands (K-2, 3-5, 6-10)</text>
+    <text x="802" y="250" fill="#ecfdf5" font-family="system-ui, sans-serif" font-size="10">Dialects (AAE) · Speech diffs</text>
+
+    <rect x="792" y="267" width="161" height="44" rx="6" fill="#064e3b" stroke="#047857"/>
+    <text x="802" y="285" fill="#6ee7b7" font-family="system-ui, sans-serif" font-size="11" font-weight="700">Future Speech Tracks</text>
+    <text x="802" y="300" fill="#ecfdf5" font-family="system-ui, sans-serif" font-size="10">Phoneme PER · Pronunciation</text>
+
+    <rect x="792" y="321" width="161" height="40" rx="6" fill="#022c22" stroke="#10b981"/>
+    <text x="872" y="338" text-anchor="middle" fill="#34d399" font-family="system-ui, sans-serif" font-size="10" font-weight="800">🤗 Hugging Face Space</text>
+    <text x="872" y="351" text-anchor="middle" fill="#a7f3d0" font-family="system-ui, sans-serif" font-size="9">Public Community Leaderboard</text>
+  </g>
+
+  <!-- Footer note inside svg -->
+  <text x="500" y="398" text-anchor="middle" fill="#64748b" font-family="system-ui, sans-serif" font-size="11">
+    Grant Project: Open Leaderboards for Benchmarking Automated Speech Recognition in Educational Contexts · Cornell University (RFP #1)
+  </text>
+</svg>

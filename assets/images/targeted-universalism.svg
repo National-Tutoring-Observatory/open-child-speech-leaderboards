@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="100%" height="100%" fill="none">
+  <defs>
+    <linearGradient id="tuBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#d97706" />
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="360" rx="16" fill="url(#tuBg)" stroke="#334155" stroke-width="1.5" />
+
+  <!-- Universal Goal Header Box -->
+  <rect x="50" y="30" width="800" height="70" rx="12" fill="#312e81" stroke="#6366f1" stroke-width="1.5" />
+  <text x="450" y="58" text-anchor="middle" fill="#fef08a" font-family="system-ui, sans-serif" font-size="14" font-weight="800" letter-spacing="1">
+    🌟 UNIVERSAL EDUCATIONAL GOAL
+  </text>
+  <text x="450" y="80" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="13" font-weight="500">
+    100% of K–12 students experience accurate, equitable, and actionable speech understanding in AI tutoring
+  </text>
+
+  <!-- Connective Lines -->
+  <path d="M 200 100 L 200 140" stroke="#818cf8" stroke-width="2" stroke-dasharray="4 4" />
+  <path d="M 450 100 L 450 140" stroke="#818cf8" stroke-width="2" stroke-dasharray="4 4" />
+  <path d="M 700 100 L 700 140" stroke="#818cf8" stroke-width="2" stroke-dasharray="4 4" />
+
+  <!-- 3 Targeted Pillars -->
+  <!-- Pillar 1: Developmental Ages -->
+  <rect x="50" y="140" width="240" height="175" rx="12" fill="#1e293b" stroke="#475569" stroke-width="1.2" />
+  <rect x="65" y="155" width="210" height="26" rx="6" fill="#f43f5e" fill-opacity="0.2" />
+  <text x="170" y="173" text-anchor="middle" fill="#fda4af" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Early Age Bands (K–2)</text>
+  <text x="65" y="202" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="11" font-weight="600">Disparity:</text>
+  <text x="65" y="218" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">Higher pitch, short vocal tract,</text>
+  <text x="65" y="232" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">developmental dysfluencies.</text>
+  <text x="65" y="256" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="11" font-weight="700">Targeted Remedy:</text>
+  <text x="65" y="272" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="11">Acoustic normalization &amp;</text>
+  <text x="65" y="286" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="11">child-tuned feature extractors.</text>
+
+  <!-- Pillar 2: Dialectal Equity -->
+  <rect x="330" y="140" width="240" height="175" rx="12" fill="#1e293b" stroke="#475569" stroke-width="1.2" />
+  <rect x="345" y="155" width="210" height="26" rx="6" fill="#f59e0b" fill-opacity="0.2" />
+  <text x="450" y="173" text-anchor="middle" fill="#fde68a" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Dialects (AAE &amp; Regional)</text>
+  <text x="345" y="202" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="11" font-weight="600">Disparity:</text>
+  <text x="345" y="218" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">Over-penalization by GAE</text>
+  <text x="345" y="232" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">pre-trained language priors.</text>
+  <text x="345" y="256" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="11" font-weight="700">Targeted Remedy:</text>
+  <text x="345" y="272" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="11">Vernacular inclusive corpora</text>
+  <text x="345" y="286" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="11">&amp; dialect-fair scoring templates.</text>
+
+  <!-- Pillar 3: Speech Sound Differences -->
+  <rect x="610" y="140" width="240" height="175" rx="12" fill="#1e293b" stroke="#475569" stroke-width="1.2" />
+  <rect x="625" y="155" width="210" height="26" rx="6" fill="#10b981" fill-opacity="0.2" />
+  <text x="730" y="173" text-anchor="middle" fill="#a7f3d0" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Clinical Speech Differences</text>
+  <text x="625" y="202" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="11" font-weight="600">Disparity:</text>
+  <text x="625" y="218" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">Catastrophic word error rates</text>
+  <text x="625" y="232" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">on atypical articulation &amp; rhotics.</text>
+  <text x="625" y="256" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="11" font-weight="700">Targeted Remedy:</text>
+  <text x="625" y="272" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="11">Disaggregated reporting &amp;</text>
+  <text x="625" y="286" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="11">error-tolerant semantic decoding.</text>
+
+  <text x="450" y="338" text-anchor="middle" fill="#64748b" font-family="system-ui, sans-serif" font-size="11">
+    Framework adopted from powell et al. · Operationalized for Speech AI in Education by Cornell University
+  </text>
+</svg>
