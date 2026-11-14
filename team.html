@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth dark">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team | Open Child Speech Leaderboards</title>
+  <meta name="description" content="Meet the Cornell University researchers building open speech recognition infrastructure for education.">
+  <script src="https://cdn.tailwindcss.com"></script><script>tailwind.config={darkMode:'class'};</script><link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-50 dark:bg-slate-950 text-slate-800 dark:text-slate-100 min-h-screen antialiased transition-colors duration-200">
+  <header class="sticky top-0 z-40 w-full backdrop-blur-md bg-white/90 dark:bg-slate-950/90 border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3 group"><span class="w-9 h-9 rounded-xl bg-gradient-to-tr from-indigo-600 to-cyan-500 flex items-center justify-center text-lg shadow-md">🎙️</span><span><span class="block font-extrabold text-sm sm:text-base tracking-tight text-slate-900 dark:text-white">Open Child Speech Leaderboards</span><span class="hidden sm:block text-[11px] text-slate-500 dark:text-slate-400 font-medium">National Tutoring Observatory · Cornell University · K-12 AI Infrastructure Program</span></span></a>
+      <nav class="hidden md:flex items-center gap-2 text-sm font-semibold" aria-label="Primary navigation"><a href="index.html" class="nav-link">Overview</a><a href="team.html" aria-current="page" class="nav-link nav-link-active">Team</a><a href="contact.html" class="nav-link">Contact</a></nav>
+      <div class="flex items-center gap-2"><button id="theme-toggle" type="button" aria-label="Toggle color theme" class="p-2 rounded-xl text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"><svg id="moon-icon" class="w-5 h-5 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg><svg id="sun-icon" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg></button><button id="mobile-menu-btn" type="button" aria-label="Open navigation" aria-expanded="false" class="md:hidden p-2 rounded-xl"><svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg></button></div>
+    </div>
+    <nav id="mobile-nav" class="hidden md:hidden border-t border-slate-200 dark:border-slate-800 px-4 py-3 bg-white dark:bg-slate-900"><a href="index.html" class="mobile-nav-link">Overview</a><a href="team.html" aria-current="page" class="mobile-nav-link mobile-nav-link-active">Team</a><a href="contact.html" class="mobile-nav-link">Contact</a></nav>
+  </header>
+  <main>
+    <section class="page-hero"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><h1>Meet the Team</h1><p>We are building an open leaderboards for benchmarking Automated Speech Recognition system in educational contexts.</p></div></section>
+    <nav class="team-quick-nav" aria-label="Team sections">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 team-quick-nav-inner">
+        <span>Jump to</span>
+        <div class="team-quick-links">
+          <a href="#principal-investigators-heading">Principal Investigators</a>
+          <a href="#collaborators-heading">Collaborators and Partners</a>
+          <a href="#research-assistants-heading">Research Assistants</a>
+        </div>
+      </div>
+    </nav>
+    <section class="py-16 md:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+        <section aria-labelledby="principal-investigators-heading">
+          <h2 id="principal-investigators-heading" class="team-section-heading">Principal Investigators</h2>
+          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <article class="person-card"><img class="person-photo" src="assets/images/team/allison-koenecke.jpg" alt="Portrait of Allison Koenecke" width="900" height="900" loading="lazy"><h3>Allison Koenecke</h3><p class="role">Assistant Professor · Cornell Tech</p><p>Researches algorithmic fairness, disparities in speech-to-text systems, and causal inference.</p><div class="person-links"><a href="https://infosci.cornell.edu/~koenecke/" target="_blank" rel="noopener noreferrer">Personal Website →</a></div></article>
+            <article class="person-card"><img class="person-photo" src="assets/images/team/satwik-dutta.png" alt="Portrait of Satwik Dutta" width="900" height="900"><h3>Satwik Dutta</h3><p class="role">Postdoctoral Associate · Cornell Bowers</p><p>Lead researcher in speech AI, child-computer interaction, and privacy-preserving ASR.</p><div class="person-links"><a href="https://satwikdutta.github.io/" target="_blank" rel="noopener noreferrer">Personal website →</a><a href="https://github.com/SatwikDutta" target="_blank" rel="noopener noreferrer">GitHub →</a></div></article>
+            <article class="person-card"><img class="person-photo person-photo-landscape" src="assets/images/team/kirk-vanacore.png" alt="Portrait of Kirk Vanacore" width="900" height="506" loading="lazy"><h3>Kirk Vanacore</h3><p class="role">Assistant Research Professor · Cornell Bowers</p><p>Studies learning sciences, tutoring dialogue, and quantitative measures of student engagement.</p><a href="https://infosci.cornell.edu/people/kirk-vanacore" target="_blank" rel="noopener noreferrer">Cornell profile →</a></article>
+            <article class="person-card"><img class="person-photo person-photo-landscape" src="assets/images/team/rachel-slama.png" alt="Portrait of Rachel Slama" width="900" height="506" loading="lazy"><h3>Rachel Slama</h3><p class="role">Assistant Research Professor · Cornell Bowers</p><p>Leads research on AI tutoring architectures, learning analytics, and public educational infrastructure.</p><a href="https://bowers.cornell.edu/people/rachel-slama-0" target="_blank" rel="noopener noreferrer">Cornell profile →</a></article>
+            <article class="person-card"><img class="person-photo" src="assets/images/team/rene-kizilcec.jpg" alt="Portrait of Rene Kizilcec" width="826" height="900" loading="lazy"><h3>Rene Kizilcec</h3><p class="role">Associate Professor · Cornell Bowers</p><p>Directs the Future of Learning Lab and studies AI, education, equity, and student engagement.</p><a href="https://rene.kizilcec.com/" target="_blank" rel="noopener noreferrer">Personal website →</a></article>
+          </div>
+        </section>
+
+        <section aria-labelledby="collaborators-heading">
+          <h2 id="collaborators-heading" class="team-section-heading">Collaborators and Partners</h2>
+          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <article class="person-card person-card-placeholder" aria-label="Collaborator or partner placeholder"><div class="person-photo person-photo-placeholder" aria-hidden="true">+</div><h3>Collaborator or Partner</h3><p class="role">Profile coming soon</p></article>
+          </div>
+        </section>
+
+        <section aria-labelledby="research-assistants-heading">
+          <h2 id="research-assistants-heading" class="team-section-heading">Research Assistants</h2>
+          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <article class="person-card"><img class="person-photo" src="assets/images/team/antonio-zannella.png" alt="Portrait of Antonio Zannella" width="1254" height="1254" loading="lazy"><h3>Antonio Zannella</h3><p class="role">Engineering Science · Freshman</p></article>
+            <article class="person-card"><img class="person-photo person-photo-adyaan" src="assets/images/team/adyaan-akram.png" alt="Portrait of Adyaan Akram" width="945" height="2048" loading="lazy"><h3>Adyaan Akram</h3><p class="role">Electrical Engineering · Senior</p></article>
+            <article class="person-card"><img class="person-photo person-photo-billy" src="assets/images/team/billy-quick.jpg" alt="Portrait of Billy Quick" width="1206" height="1168" loading="lazy"><h3>Billy Quick</h3><p class="role">Linguistics and Computer Science · Sophomore</p></article>
+            <article class="person-card"><img class="person-photo" src="assets/images/team/celeste-hoo.png" alt="Portrait of Celeste Hoo" width="1084" height="1084" loading="lazy"><h3>Celeste Hoo</h3><p class="role">Information Science (UX) · Junior</p></article>
+            <article class="person-card"><img class="person-photo person-photo-cynthia" src="assets/images/team/cynthia-lu.jpg" alt="Portrait of Cynthia Lu" width="845" height="1375" loading="lazy"><h3>Cynthia Lu</h3><p class="role">Electrical Engineering · Freshman</p></article>
+            <article class="person-card"><img class="person-photo" src="assets/images/team/stephen-lee.jpg" alt="Portrait of Stephen Lee" width="1200" height="1200" loading="lazy"><h3>Stephen Lee</h3><p class="role">Computer Science (Engineering) · Freshman</p></article>
+            <article class="person-card"><img class="person-photo person-photo-vishwa" src="assets/images/team/vishwa-kumaravel.jpg" alt="Portrait of Vishwa Kumaravel" width="1536" height="2048" loading="lazy"><h3>Vishwa Kumaravel</h3><p class="role">Computer Science · Senior</p></article>
+            <article class="person-card"><img class="person-photo" src="assets/images/team/abhejay-murali.jpg" alt="Portrait of Abhejay Murali" width="229" height="256" loading="lazy"><h3>Abhejay Murali</h3><p class="role">Independent AI Researcher</p></article>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <section class="partner-pane" aria-label="Partner organizations">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="partner-logo-grid">
+        <a href="https://k12-ai-infrastructure.org/" target="_blank" rel="noopener noreferrer" class="partner-logo-card" aria-label="Visit the K-12 AI Infrastructure Program website">
+          <img class="k12-infrastructure-logo" src="assets/images/logos/k12-ai-infrastructure.png" alt="K-12 AI Infrastructure Program" width="1157" height="166" loading="lazy">
+        </a>
+        <a href="https://nationaltutoringobservatory.org/" target="_blank" rel="noopener noreferrer" class="partner-logo-card" aria-label="Visit the National Tutoring Observatory website">
+          <img src="assets/images/logos/national-tutoring-observatory.png" alt="National Tutoring Observatory" width="320" height="120" loading="lazy">
+        </a>
+        <a href="https://bowers.cornell.edu/" target="_blank" rel="noopener noreferrer" class="partner-logo-card" aria-label="Visit the Cornell Bowers website">
+          <img src="assets/images/logos/cornell-bowers.svg" alt="Cornell Ann S. Bowers College of Computing and Information Science" width="468" height="80" loading="lazy">
+        </a>
+        <a href="https://tech.cornell.edu/" target="_blank" rel="noopener noreferrer" class="partner-logo-card" aria-label="Visit the Cornell Tech website">
+          <img class="cornell-tech-logo" src="assets/images/logos/cornell-tech.svg" alt="Cornell Tech" width="400" height="115" loading="lazy">
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sponsor-pane" aria-label="Project sponsorship">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="sponsor-card">
+        <div class="sponsor-content">
+          <p>
+            The <a href="https://k12-ai-infrastructure.org/cornell-university/" target="_blank" rel="noopener noreferrer" class="sponsor-project-link">Open Leaderboards for Benchmarking Automated Speech Recognition in Educational Contexts</a> project is supported by the
+            <a href="https://k12-ai-infrastructure.org/" target="_blank" rel="noopener noreferrer">K-12 AI Infrastructure Program</a>, an initiative of
+            <a href="https://digitalpromise.org/" target="_blank" rel="noopener noreferrer">Digital Promise</a> alongside core partners
+            <a href="https://www.learningdatainsights.com/" target="_blank" rel="noopener noreferrer">Learning Data Insights</a>,
+            <a href="https://www.drivendata.org/" target="_blank" rel="noopener noreferrer">DrivenData</a>, the
+            <a href="https://mdi.georgetown.edu/" target="_blank" rel="noopener noreferrer">Massive Data Institute</a> at Georgetown University, and
+            <a href="https://www.gse.upenn.edu/our-expertise/catalyst-penn-gse" target="_blank" rel="noopener noreferrer">Catalyst @ Penn GSE</a>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row md:items-center justify-between gap-4"><div><div class="font-bold text-slate-900 dark:text-white text-sm">Open Child Speech Leaderboards</div><div class="mt-1">National Tutoring Observatory · Cornell University · K-12 AI Infrastructure Program</div></div><div class="flex gap-4 font-medium"><a href="index.html">Overview</a><a href="contact.html">Contact</a><a href="https://github.com/SatwikDutta" target="_blank" rel="noopener noreferrer">GitHub</a></div></div></footer>
+  <script src="js/app.js"></script>
+</body></html>
