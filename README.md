@@ -6,6 +6,7 @@ A lightweight, multi-page project website for Cornell University's work on autom
 
 - `index.html` — project overview and research approach
 - `team.html` — investigator and collaborator profiles
+- `resources.html` — resources for child speech research and practice
 - `contact.html` — project, research, and program contact routes
 
 The site uses static HTML, Tailwind CSS from its CDN, and a small shared JavaScript file for theme and mobile-navigation behavior. No build step or package installation is required.
