@@ -4,7 +4,7 @@
   <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Team | Open Child Speech Leaderboards</title>
   <meta name="description" content="Meet the Cornell University researchers building open speech recognition infrastructure for education.">
-  <script src="https://cdn.tailwindcss.com"></script><script>tailwind.config={darkMode:'class'};</script><link rel="stylesheet" href="style.css">
+  <script src="https://cdn.tailwindcss.com"></script><script>tailwind.config={darkMode:'class'};</script><link rel="stylesheet" href="style.css?v=955cc732">
 </head>
 <body class="bg-slate-50 dark:bg-slate-950 text-slate-800 dark:text-slate-100 min-h-screen antialiased transition-colors duration-200">
   <header class="sticky top-0 z-40 w-full backdrop-blur-md bg-white/90 dark:bg-slate-950/90 border-b border-slate-200 dark:border-slate-800">
@@ -15,10 +15,18 @@
     </div>
     <nav id="mobile-nav" class="hidden lg:hidden border-t border-slate-200 dark:border-slate-800 px-4 py-3 bg-white dark:bg-slate-900"><a href="index.html" class="mobile-nav-link">Overview</a><a href="team.html" aria-current="page" class="mobile-nav-link mobile-nav-link-active">Team</a><a href="resources.html" class="mobile-nav-link">Resources</a><a href="partner.html" class="mobile-nav-link">Partner</a><a href="contact.html" class="mobile-nav-link">Contact</a></nav>
   </header>
-  <main>
-    <section class="page-hero"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><h1>Meet the Team</h1><p>We are building an open leaderboards for benchmarking Automated Speech Recognition system in educational contexts.</p></div></section>
+  <main class="editorial-page">
+    <section class="editorial-hero">
+      <div class="editorial-wrap editorial-hero-inner">
+        <div>
+          <h1>Meet the Team</h1>
+          <p>Meet the researchers, collaborators, and students building open benchmarks for speech recognition in educational settings.</p>
+        </div>
+        <img class="editorial-hero-image" src="assets/images/heroes/team.jpg" alt="" width="1200" height="800" fetchpriority="high">
+      </div>
+    </section>
     <nav class="team-quick-nav" aria-label="Team sections">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 team-quick-nav-inner">
+      <div class="editorial-wrap team-quick-nav-inner">
         <span>Jump to</span>
         <div class="team-quick-links">
           <a href="#principal-investigators-heading">Principal Investigators</a>
@@ -27,41 +35,39 @@
         </div>
       </div>
     </nav>
-    <section class="py-16 md:py-20">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
-        <section aria-labelledby="principal-investigators-heading">
-          <h2 id="principal-investigators-heading" class="team-section-heading">Principal Investigators</h2>
-          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            <article class="person-card"><img class="person-photo" src="assets/images/team/allison-koenecke.jpg" alt="Portrait of Allison Koenecke" width="900" height="900" loading="lazy"><h3>Allison Koenecke</h3><p class="role">Assistant Professor · Cornell Tech</p><p>Researches algorithmic fairness, disparities in speech-to-text systems, and causal inference.</p><div class="person-links"><a href="https://infosci.cornell.edu/~koenecke/" target="_blank" rel="noopener noreferrer">Personal Website →</a></div></article>
-            <article class="person-card"><img class="person-photo" src="assets/images/team/satwik-dutta.png" alt="Portrait of Satwik Dutta" width="900" height="900"><h3>Satwik Dutta</h3><p class="role">Postdoctoral Associate · Cornell Bowers</p><p>Lead researcher in speech AI, child-computer interaction, and privacy-preserving ASR.</p><div class="person-links"><a href="https://satwikdutta.github.io/" target="_blank" rel="noopener noreferrer">Personal website →</a><a href="https://github.com/SatwikDutta" target="_blank" rel="noopener noreferrer">GitHub →</a></div></article>
-            <article class="person-card"><img class="person-photo person-photo-landscape" src="assets/images/team/kirk-vanacore.png" alt="Portrait of Kirk Vanacore" width="900" height="506" loading="lazy"><h3>Kirk Vanacore</h3><p class="role">Assistant Research Professor · Cornell Bowers</p><p>Studies learning sciences, tutoring dialogue, and quantitative measures of student engagement.</p><a href="https://infosci.cornell.edu/people/kirk-vanacore" target="_blank" rel="noopener noreferrer">Cornell profile →</a></article>
-            <article class="person-card"><img class="person-photo person-photo-landscape" src="assets/images/team/rachel-slama.png" alt="Portrait of Rachel Slama" width="900" height="506" loading="lazy"><h3>Rachel Slama</h3><p class="role">Assistant Research Professor · Cornell Bowers</p><p>Leads research on AI tutoring architectures, learning analytics, and public educational infrastructure.</p><a href="https://bowers.cornell.edu/people/rachel-slama-0" target="_blank" rel="noopener noreferrer">Cornell profile →</a></article>
-            <article class="person-card"><img class="person-photo" src="assets/images/team/rene-kizilcec.jpg" alt="Portrait of Rene Kizilcec" width="826" height="900" loading="lazy"><h3>Rene Kizilcec</h3><p class="role">Associate Professor · Cornell Bowers</p><p>Directs the Future of Learning Lab and studies AI, education, equity, and student engagement.</p><a href="https://rene.kizilcec.com/" target="_blank" rel="noopener noreferrer">Personal website →</a></article>
-          </div>
-        </section>
+    <div class="editorial-wrap editorial-content space-y-16">
+      <section aria-labelledby="principal-investigators-heading">
+        <h2 id="principal-investigators-heading" class="team-section-heading">Principal Investigators</h2>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <article class="person-card"><img class="person-photo" src="assets/images/team/allison-koenecke.jpg" alt="Portrait of Allison Koenecke" width="900" height="900" loading="lazy"><h3>Allison Koenecke</h3><p class="role">Assistant Professor · Cornell Tech</p><p>Researches algorithmic fairness, disparities in speech-to-text systems, and causal inference.</p><div class="person-links"><a href="https://infosci.cornell.edu/~koenecke/" target="_blank" rel="noopener noreferrer">Personal Website →</a></div></article>
+          <article class="person-card"><img class="person-photo" src="assets/images/team/satwik-dutta.png" alt="Portrait of Satwik Dutta" width="900" height="900"><h3>Satwik Dutta</h3><p class="role">Postdoctoral Associate · Cornell Bowers</p><p>Lead researcher in speech AI, child-computer interaction, and privacy-preserving ASR.</p><div class="person-links"><a href="https://satwikdutta.github.io/" target="_blank" rel="noopener noreferrer">Personal website →</a><a href="https://github.com/SatwikDutta" target="_blank" rel="noopener noreferrer">GitHub →</a></div></article>
+          <article class="person-card"><img class="person-photo person-photo-landscape" src="assets/images/team/kirk-vanacore.png" alt="Portrait of Kirk Vanacore" width="900" height="506" loading="lazy"><h3>Kirk Vanacore</h3><p class="role">Assistant Research Professor · Cornell Bowers</p><p>Studies learning sciences, tutoring dialogue, and quantitative measures of student engagement.</p><a href="https://infosci.cornell.edu/people/kirk-vanacore" target="_blank" rel="noopener noreferrer">Cornell profile →</a></article>
+          <article class="person-card"><img class="person-photo person-photo-landscape" src="assets/images/team/rachel-slama.png" alt="Portrait of Rachel Slama" width="900" height="506" loading="lazy"><h3>Rachel Slama</h3><p class="role">Assistant Research Professor · Cornell Bowers</p><p>Leads research on AI tutoring architectures, learning analytics, and public educational infrastructure.</p><a href="https://bowers.cornell.edu/people/rachel-slama-0" target="_blank" rel="noopener noreferrer">Cornell profile →</a></article>
+          <article class="person-card"><img class="person-photo" src="assets/images/team/rene-kizilcec.jpg" alt="Portrait of Rene Kizilcec" width="826" height="900" loading="lazy"><h3>Rene Kizilcec</h3><p class="role">Associate Professor · Cornell Bowers</p><p>Directs the Future of Learning Lab and studies AI, education, equity, and student engagement.</p><a href="https://rene.kizilcec.com/" target="_blank" rel="noopener noreferrer">Personal website →</a></article>
+        </div>
+      </section>
 
-        <section aria-labelledby="collaborators-heading">
-          <h2 id="collaborators-heading" class="team-section-heading">Collaborators and Partners</h2>
-          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            <article class="person-card person-card-placeholder" aria-label="Collaborator or partner placeholder"><div class="person-photo person-photo-placeholder" aria-hidden="true">+</div><h3>Collaborator or Partner</h3><p class="role">Profile coming soon</p></article>
-          </div>
-        </section>
+      <section aria-labelledby="collaborators-heading">
+        <h2 id="collaborators-heading" class="team-section-heading">Collaborators and Partners</h2>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <article class="person-card person-card-placeholder" aria-label="Collaborator or partner placeholder"><div class="person-photo person-photo-placeholder" aria-hidden="true">+</div><h3>Collaborator or Partner</h3><p class="role">Profile coming soon</p></article>
+        </div>
+      </section>
 
-        <section aria-labelledby="research-assistants-heading">
-          <h2 id="research-assistants-heading" class="team-section-heading">Research Assistants</h2>
-          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            <article class="person-card"><img class="person-photo" src="assets/images/team/antonio-zannella.png" alt="Portrait of Antonio Zannella" width="1254" height="1254" loading="lazy"><h3>Antonio Zannella</h3><p class="role">Engineering Science · Freshman</p></article>
-            <article class="person-card"><img class="person-photo person-photo-adyaan" src="assets/images/team/adyaan-akram.png" alt="Portrait of Adyaan Akram" width="945" height="2048" loading="lazy"><h3>Adyaan Akram</h3><p class="role">Electrical Engineering · Senior</p></article>
-            <article class="person-card"><img class="person-photo person-photo-billy" src="assets/images/team/billy-quick.jpg" alt="Portrait of Billy Quick" width="1206" height="1168" loading="lazy"><h3>Billy Quick</h3><p class="role">Linguistics and Computer Science · Sophomore</p></article>
-            <article class="person-card"><img class="person-photo" src="assets/images/team/celeste-hoo.png" alt="Portrait of Celeste Hoo" width="1084" height="1084" loading="lazy"><h3>Celeste Hoo</h3><p class="role">Information Science (UX) · Junior</p></article>
-            <article class="person-card"><img class="person-photo person-photo-cynthia" src="assets/images/team/cynthia-lu.jpg" alt="Portrait of Cynthia Lu" width="845" height="1375" loading="lazy"><h3>Cynthia Lu</h3><p class="role">Electrical Engineering · Freshman</p></article>
-            <article class="person-card"><img class="person-photo" src="assets/images/team/stephen-lee.jpg" alt="Portrait of Stephen Lee" width="1200" height="1200" loading="lazy"><h3>Stephen Lee</h3><p class="role">Computer Science (Engineering) · Freshman</p></article>
-            <article class="person-card"><img class="person-photo person-photo-vishwa" src="assets/images/team/vishwa-kumaravel.jpg" alt="Portrait of Vishwa Kumaravel" width="1536" height="2048" loading="lazy"><h3>Vishwa Kumaravel</h3><p class="role">Computer Science · Senior</p></article>
-            <article class="person-card"><img class="person-photo" src="assets/images/team/abhejay-murali.jpg" alt="Portrait of Abhejay Murali" width="229" height="256" loading="lazy"><h3>Abhejay Murali</h3><p class="role">Independent AI Researcher</p></article>
-          </div>
-        </section>
-      </div>
-    </section>
+      <section aria-labelledby="research-assistants-heading">
+        <h2 id="research-assistants-heading" class="team-section-heading">Research Assistants</h2>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <article class="person-card"><img class="person-photo" src="assets/images/team/antonio-zannella.png" alt="Portrait of Antonio Zannella" width="1254" height="1254" loading="lazy"><h3>Antonio Zannella</h3><p class="role">Engineering Science · Freshman</p></article>
+          <article class="person-card"><img class="person-photo person-photo-adyaan" src="assets/images/team/adyaan-akram.png" alt="Portrait of Adyaan Akram" width="945" height="2048" loading="lazy"><h3>Adyaan Akram</h3><p class="role">Electrical Engineering · Senior</p></article>
+          <article class="person-card"><img class="person-photo person-photo-billy" src="assets/images/team/billy-quick.jpg" alt="Portrait of Billy Quick" width="1206" height="1168" loading="lazy"><h3>Billy Quick</h3><p class="role">Linguistics and Computer Science · Sophomore</p></article>
+          <article class="person-card"><img class="person-photo" src="assets/images/team/celeste-hoo.png" alt="Portrait of Celeste Hoo" width="1084" height="1084" loading="lazy"><h3>Celeste Hoo</h3><p class="role">Information Science (UX) · Junior</p></article>
+          <article class="person-card"><img class="person-photo person-photo-cynthia" src="assets/images/team/cynthia-lu.jpg" alt="Portrait of Cynthia Lu" width="845" height="1375" loading="lazy"><h3>Cynthia Lu</h3><p class="role">Electrical Engineering · Freshman</p></article>
+          <article class="person-card"><img class="person-photo" src="assets/images/team/stephen-lee.jpg" alt="Portrait of Stephen Lee" width="1200" height="1200" loading="lazy"><h3>Stephen Lee</h3><p class="role">Computer Science (Engineering) · Freshman</p></article>
+          <article class="person-card"><img class="person-photo person-photo-vishwa" src="assets/images/team/vishwa-kumaravel.jpg" alt="Portrait of Vishwa Kumaravel" width="1536" height="2048" loading="lazy"><h3>Vishwa Kumaravel</h3><p class="role">Computer Science · Senior</p></article>
+          <article class="person-card"><img class="person-photo" src="assets/images/team/abhejay-murali.jpg" alt="Portrait of Abhejay Murali" width="229" height="256" loading="lazy"><h3>Abhejay Murali</h3><p class="role">Independent AI Researcher</p></article>
+        </div>
+      </section>
+    </div>
   </main>
 
   <section class="partner-pane" aria-label="Partner organizations">

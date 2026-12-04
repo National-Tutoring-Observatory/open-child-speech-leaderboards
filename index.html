@@ -7,7 +7,7 @@
   <meta name="description" content="Cornell University's open educational speech recognition project for more accurate and equitable K-12 learning technologies.">
   <script src="https://cdn.tailwindcss.com"></script>
   <script>tailwind.config={darkMode:'class',theme:{extend:{colors:{brand:{500:'#6366f1',600:'#4f46e5'}}}}};</script>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=955cc732">
 </head>
 <body class="bg-slate-50 dark:bg-slate-950 text-slate-800 dark:text-slate-100 min-h-screen antialiased selection:bg-indigo-500 selection:text-white transition-colors duration-200">
   <header class="sticky top-0 z-40 w-full backdrop-blur-md bg-white/90 dark:bg-slate-950/90 border-b border-slate-200 dark:border-slate-800">
@@ -36,21 +36,33 @@
     </nav>
   </header>
 
-  <main>
-    <section class="relative py-16 md:py-24 overflow-hidden border-b border-slate-200 dark:border-slate-800 bg-gradient-to-b from-white via-indigo-50/30 to-slate-50 dark:from-slate-950 dark:via-indigo-950/20 dark:to-slate-950">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-slate-900 dark:text-white leading-[1.1] max-w-5xl">Building better <span class="gradient-text">speech technology</span> for children</h1>
-        <p class="mt-6 text-lg md:text-xl text-slate-600 dark:text-slate-300 max-w-4xl leading-relaxed">Modern speech systems often perform well on adult conversational benchmarks but struggle with children's developing speech and the realities of natural learning environments, including classroom noise, tutoring dialogue, and specialized academic language. These failures can limit participation and make AI-supported learning less effective. We study these challenges and build open tools and models to help educational technologies serve more students effectively.</p>
+  <main class="editorial-page">
+    <section class="editorial-hero editorial-hero-overview">
+      <div class="editorial-wrap editorial-hero-inner">
+        <div>
+          <h1>Building better <span>speech technology</span> for children</h1>
+          <p>Speech recognition can struggle with children’s developing speech, classroom noise, and the language students use while learning. We build open benchmarks, tools, and models to help educational technologies serve more students.</p>
+          <a class="editorial-button" href="resources.html">Explore research resources <span aria-hidden="true">→</span></a>
+        </div>
+        <img class="editorial-hero-image" src="assets/images/heroes/overview.jpg" alt="" width="1200" height="800" fetchpriority="high">
       </div>
     </section>
 
-    <section class="py-16 md:py-20">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid md:grid-cols-3 gap-6">
-          <article class="feature-card"><div class="text-2xl" aria-hidden="true">🎧</div><h3>Real learning environments</h3><p>We focus on authentic educational speech, including tutoring conversations and the acoustic realities of classrooms.</p></article>
-          <article class="feature-card"><div class="text-2xl" aria-hidden="true">🧒</div><h3>Child-centered research</h3><p>Our work accounts for age-related acoustic and language differences often overlooked by general-purpose systems.</p></article>
-          <article class="feature-card"><div class="text-2xl" aria-hidden="true">🔓</div><h3>Open infrastructure</h3><p>We create reusable research infrastructure that enables others to evaluate and improve educational speech systems.</p></article>
-        </div>
+    <section class="editorial-wrap editorial-content" aria-labelledby="research-focus">
+      <h2 id="research-focus" class="editorial-heading">Our research focus</h2>
+      <div class="editorial-card-grid">
+        <article class="editorial-card">
+          <h3>Real learning environments</h3>
+          <p>We focus on authentic educational speech, including tutoring conversations and the acoustic realities of classrooms.</p>
+        </article>
+        <article class="editorial-card">
+          <h3>Child-centered research</h3>
+          <p>Our work accounts for age-related acoustic and language differences often overlooked by general-purpose systems.</p>
+        </article>
+        <article class="editorial-card">
+          <h3>Open infrastructure</h3>
+          <p>We create reusable research infrastructure that enables others to evaluate and improve educational speech systems.</p>
+        </article>
       </div>
     </section>
 
